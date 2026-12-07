@@ -85,5 +85,5 @@ M8 Panorama — творческая среда и генератор треко
 
 
 
-ssh 161.104.53.70 'grep -v "^SMTP_" /opt/psy-platform/.env > /tmp/e && mv /tmp/e /opt/psy-platform/.env && printf "SMTP_HOST=mail.hosting.reg.ru\nSMTP_PORT=465\nSMTP_USER=ole@olesyakravt.ru\nSMTP_PASSWORD=Gabafan6789& >> /opt/psy-platform/.env'
+ssh -t 161.104.53.70 'read -s -p "Пароль ящика ole@olesyakravt.ru: " PW; echo; grep -v "^SMTP_" /opt/psy-platform/.env > /tmp/e && mv /tmp/e /opt/psy-platform/.env && printf "%s\n" "SMTP_HOST=mail.hosting.reg.ru" "SMTP_PORT=465" "SMTP_USER=ole@olesyakravt.ru" "SMTP_PASSWORD= Gabafan6789 "SMTP_FROM=ole@olesyakravt.ru" >> /opt/psy-platform/.env && echo "OK: SMTP-блок записан"'
 
