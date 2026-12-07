@@ -82,3 +82,7 @@ nohup uvicorn realize.server:app --port 8000 > /tmp/m8srv.log 2>&1 &
 
 
 M8 Panorama — творческая среда и генератор треков продакшн-уровня
+
+
+
+ssh 161.104.53.70 'cp /opt/psy-platform/.env /opt/psy-platform/.env.bak; sed -i "/^SMTP_HOST=/d; /^SMTP_PORT=/d; /^SMTP_USER=/d; /^SMTP_PASSWORD=*** /^SMTP_FROM=/d" /opt/psy-platform/.env; printf "SMTP_HOST=mail.hosting.reg.ru\nSMTP_PORT=465\nSMTP_USER=ole@olesyakravt.ru\nSMTP_PASSWORD=*** >> /opt/psy-platform/.env'
